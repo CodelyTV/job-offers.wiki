@@ -1,5 +1,3 @@
-# Backend Software Engineer
-
 ## {▸} Contexto
 
 - 🌱 Codely [empezó hace más de 5 años](https://www.youtube.com/watch?v=Abs4nj5OccA) con Javi & Rafa como un canal de Youtube para difundir conocimientos de programación. Además, nos pusimos unos meses después a hacer formaciones tech en empresas
