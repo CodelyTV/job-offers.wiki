@@ -42,7 +42,7 @@
 
 ## 🕺 Con quién lo harás
 
-![Equipo actual de Codely](/assets/codely-hawaiians.jpg)
+![Equipo actual de Codely](https://github.com/CodelyTV/job-offers/raw/master/codely-hawaiians.jpg)
 
 🌶  [Núria](https://twitter.com/nuria_codes)
 
