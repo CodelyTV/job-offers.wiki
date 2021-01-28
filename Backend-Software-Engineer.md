@@ -52,15 +52,28 @@
 
 ![Equipo actual de Codely](https://github.com/CodelyTV/job-offers/raw/master/codely-hawaiians.jpg)
 
+### [🧑🏼‍🦱 Nico Bour](https://linkedin.com/in/nicobour)
 
-🌶  [Núria](https://twitter.com/nuria_codes)
+- Tras emprender con Uvinum durante 11 años, me he unido feliz desde hace 5 meses a Codely y me encargo del negocio, el marketing y las finanzas. Ayudo para que Javi, Núria y Rafa puedan desarrollar todo su talento que es mucho.
+- [🐦 @nicobour en Twitter](https://twitter.com/nicobour)
 
-👱‍♂️  [Nico](https://twitter.com/nicobour)
+### [🌶 Núria Soriano](https://nuriasatorres.com)
 
-👨🏻  [Javi](https://twitter.com/JavierCane)
+- He trabajado como frontend en varias empresas de consultoría y start-ups, poniendo foco en CSS, buenas prácticas y accesibilidad. Siempre me ha gustado compartir conocimientos dando charlas y he llegado a Codely para seguir compartiendo todo lo aprendido estos años en los cursos frontend.
+- [🐦 @nuria_codes en Twitter](https://twitter.com/nuria_codes)
+- [🐙 @nuria-fl en GitHub](https://github.com/nuria-fl)
 
-💂‍♀️️  [Rafa](https://twitter.com/rafaoe)
+### [🧔🏻 Javier Ferrer](https://linkedin.com/in/javiercane)
 
+- Cofundador de Codely. Siempre me han interesado las buenas prácticas de programación, cuestionarme la forma de hacer las cosas, y trabajar en equipo. Tengo la suerte de que poder compartir eso cada día en Codely.
+- [🐦 @JavierCane en Twitter](https://twitter.com/JavierCane)
+- [🐙 @JavierCane en GitHub](https://github.com/JavierCane)
+
+### [💂🏼 Rafa Gómez](https://linkedin.com/in/rgomezcasas)
+
+- Cofundador de Codely. He tenido la suerte de trabajar en empresas con un alto tráfico y donde la mantenibilidad/escalabilidad era muy prioritario y eso es lo que intento plasmar en los cursos que hacemos.
+- [🐦 @rafaoe en Twitter](https://twitter.com/rafaoe)
+- [🐙 @rgomezcasas en GitHub](https://github.com/rgomezcasas)
 
 ## ☝️ Requisitos
 
