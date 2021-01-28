@@ -87,3 +87,11 @@
     - 1k€/año formación (donar si no usas)
     - 23 días laborables + día cumpleaños
     - 40 horas semanales - mínimo 3h/día coincidiendo
+
+## ¿Cómo es el proceso de selección?
+- 📝 Enviar formulario
+- 🤝 Entrevista rápida para conocernos (20-30 minutos)
+- 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora). 
+    - No pedimos prueba técnica, sabemos que no todo el mundo puede dedicar dos días a desarrollar una prueba técnica en casa y no queremos dejar a nadie fuera.
+- 🎩 Entrevista final: formalizar y pulir los términos (1 hora)
+- 📜 Oferta formal
