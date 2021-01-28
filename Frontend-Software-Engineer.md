@@ -109,10 +109,10 @@
     - 40 horas semanales - mínimo 3h/día coincidiendo
 
 ## 🔜 ¿Cómo es el proceso de selección?
-Pedimos el tiempo que estamos dispuestos a dar a cambio 😊 Por eso hemos planteado el proceso de selección en estas fases:
+Pedimos el tiempo que estamos dispuestos a dar a cambio, por eso hemos planteado el proceso de selección en estas fases 😊:
 - 📝 [Enviar este formulario](https://forms.gle/8ToUTj3Yswjp8nng7) (5-10 minutos)
 - 🤝 Entrevista rápida para conocernos (20-30 minutos)
-- 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora). 
+- 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora)
     - No pedimos prueba técnica, sabemos que no todo el mundo puede dedicar dos días a desarrollar una prueba técnica en casa y no queremos dejar a nadie fuera.
 - 🎩 Entrevista final: formalizar y pulir los términos (1 hora)
 - 📜 Oferta formal
