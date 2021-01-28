@@ -1,12 +1,13 @@
 # Backend Software Engineer
 
-## {▸} Breve historia
+## {▸} Breve historia sobre nosotros
 
 - Codely empezó hace más de 3 años con Javi & Rafa como un canal de Youtube para difundir conocimientos de programación. Además, hacíamos formaciones tech en empresas
 - Viendo que funcionaba muy bien, decidimos crear cursos para programadores experimentados bajo la plataforma codelytv
 - Ilusionados con el crecimiento de la plataforma, nos pusimos a dar servicio a empresas con Codely Pro
 - Todo esto se nos ha ido de las manos en el buen sentido de la palabra, y tras unirse Nico y Nuria, necesitamos 2 personas claves más para tener un equipo de lujo para afrontar los distintos retos que tenemos. 
 - Si tuviéramos que decir en una frase qué somos, esto sería: Codely es la plataforma online de formación para equipos de desarrollo con cursos centrados en buenas prácticas. Pero con un matiz: Sólo enseñar no basta, entretener también es importante 
+
 ## {▸} Contexto
 
 - 📈 Cada día más empresas confían en Codely para formar a sus equipos técnicos
