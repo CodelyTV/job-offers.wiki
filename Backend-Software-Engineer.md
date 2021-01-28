@@ -100,6 +100,7 @@
 - 🗺️ Ubicación:
     - Si Barcelona o cercanías: Mínimo 1-2 días/semana en ofi (remoto opcional)
     - Si fuera de Barcelona o cercanías: Mínimo 2-3 días cada mes y medio
+    - A día de hoy no estamos preparados para asumir la complejidad legal y logística de contratar a alguien de fuera de España. Lo sentimos enormemente pero sólo podremos considerar CVs de personas residentes en España
 - 💰 Rango salarial: 40-50k + Bonus
     - Equipo de trabajo a elegir
     - 1k€ setup para trabajo en remoto
