@@ -1,0 +1,89 @@
+# Frontend Software Engineer
+
+## {▸} Contexto
+
+- 📈 Cada día más empresas confían en Codely para formar a sus equipos técnicos
+- 🏭 Se están haciendo evidentes las carencias de la parte plataforma (muchas empresas + falta automatización)
+- 💪 Conclusión: Esto valida MVP, toca SOLIDificar
+- 🏗️ Categoría frontend en Codely: Volumen de trabajo importante (cursos + desarrollo)
+- 🤼‍♂️ Equipo
+    - Nos gusta tener espíritu crítico y aceptar retos tecnológicos para investigar y trastear pudiendo hacer divulgación al respecto divirtiéndonos en el camino
+    - Gente abierta de mente que no se cierra a trabajar con ninguna tecnología
+    - Nos podemos permitir el lujo de reducir al máximo la jerarquía y burocracia en el proceso de toma de decisiones
+
+## 🔮 A dónde vamos
+
+- 🔖 Contenidos
+    - Seguir trabajando en categorías frontend + backend
+    - Aceptación cursos existentes y necesidad de más por feedback usuarios
+- 🌈 Plataforma propia
+    - Hasta ahora usamos una plataforma de cursos externa
+    - Necesitamos sentar las bases de lo que será la nueva plataforma de formación de Codely que permita iterar para tener un producto sostenible al largo plazo
+    - Objetivo final: Pasar de catálogo de cursos a plataforma de formación
+- 🔷 TypeScript
+    - Creemos que la tendencia ya bastante asentada es JavaScript incluso en backend
+    - Consideramos necesario seguir teniendo tipado estricto
+- 🎨 Frontend basado en componentes
+    - Framework por decidir
+- ♻️ Cultura de despliegue continuo
+    - Testing como habilidad y no como rol
+    - Alto grado de confianza en la pipeline de despliegue
+    - Múltiples despliegues al día
+
+## 🤔 Qué harás en Codely
+
+- 💻 Desarrollar:
+    - Tomar decisiones técnicas para avanzar en el desarrollo de la plataforma
+    - Implementar las bases de la plataforma
+    - [Ejemplos](https://github.com/CodelyTV/php-ddd-example), [herramientas](https://github.com/CodelyTV/pr-size-labeler), [frameworks](https://github.com/CodelyTV/dotly), y [fantasía](https://github.com/CodelyTV/jetbrains-theme) Open Source en GitHub
+- 🎥 Generar contenido aportando a la comunidad:
+    - Vídeos públicos en [el canal de YouTube](https://www.youtube.com/CodelyTV)
+    - Cursos completos en la [plataforma de CodelyTV Pro](https://codely.tv/pro/cursos)
+
+## 🕺 Con quién lo harás
+
+![Equipo actual de Codely](/assets/codely-hawaiians.jpg)
+
+🌶  [Núria](https://twitter.com/nuria_codes)
+
+👱‍♂️  [Nico](https://twitter.com/nicobour)
+
+👨🏻  [Javi](https://twitter.com/JavierCane)
+
+💂‍♀️️  [Rafa](https://twitter.com/rafaoe)
+
+
+## ☝️ Requisitos
+
+- 🗓️ Mínimo 3 años de experiencia trabajando en equipo
+- ♻️ Costumbre de trabajar con cultura de testing e integración continua
+- 📱 Haber trabajado en entornos web con APIs manteniéndolas al largo plazo
+- 🚀 Tomar decisiones pragmáticas VS. entregar
+- 🫖 Inglés nivel programación: Capacidad de reportar bugs, documentar progreso, leer artículos y ver charlas en inglés
+- ☣️ Toxicidad fuera: No queremos ni rockstars, ni ninjas, ni jedis, ni Doraemons (bueno, si eres Doraemon sí)
+- 🌈 Perfiles multidisciplinares: Si hasta ahora tienes un perfil con más experiencia en backend o en frontend, está bien y encaja perfectamente. Lo importante es que quieras tender hacia un perfil multidisciplinar pudiendo llevar a cabo tareas de forma autónoma pasando por todas las capas (con ayuda del equipo, obviamente 😊)
+- 💍 Nos gusta trabajar con gente que no tenga reparo en hacer tareas de soporte a usuarios
+    - Por qué: Tener contacto directo con usuarios nos ayuda a detectar necesidades de contenido y funcionalidades, identificar cómo mejorar la didáctica en siguientes cursos, etc
+- 🏗️ Arquitectura en aplicaciones JavaScript: te has peleado creando aplicaciones complejas que sean mantenibles
+- 🍱 Trabajas con una aplicación con un Framework basado en componentes: nos da igual si eres de React, Vue o Angular, sabemos que si tienes suficiente experiencia con uno, puedes aprender cualquier otro con facilidad.
+
+## Nice to have
+
+- TypeScript
+- Testing Library
+- PWA
+- Grabación:
+  - Valoramos experiencia dando charlas o facilitando formaciones
+  - Te ayudaremos a evolucionar en ese sentido 🙂
+
+## 🤟 Qué ofrecemos
+
+- 🗺️ Ubicación:
+    - Si Barcelona o cercanías: Mínimo 1-2 días/semana en ofi (remoto opcional)
+    - Si fuera de Barcelona o cercanías: Mínimo 2-3 días cada mes y medio
+- 💰 Rango salarial: 40-50k + Bonus
+    - Equipo de trabajo a elegir
+    - 1k€ setup para trabajo en remoto
+    - 1k€/año formación (donar si no usas)
+    - 23 días laborables + día cumpleaños
+    - 40 horas semanales - mínimo 3h/día coincidiendo
