@@ -109,7 +109,7 @@
     - Horario flexible mínimo coincidiendo 3h/día
 
 ## 🔜 ¿Cómo es el proceso de selección?
-Pedimos el tiempo que estamos dispuestos a dar a cambio 😊 Por eso hemos planteado el proceso de selección en estas fases:
+Pedimos el tiempo que estamos dispuestos a dar a cambio, por eso hemos planteado el proceso en estas fases:
 - 📝 [Enviar este formulario](https://forms.gle/xfwNYn6PPJognXkw9) (5-10 minutos)
 - 🤝 Entrevista rápida para conocernos (20-30 minutos)
 - 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora). 
