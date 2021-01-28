@@ -110,7 +110,7 @@
 
 ## 🔜 ¿Cómo es el proceso de selección?
 Pedimos el tiempo que estamos dispuestos a dar a cambio 😊 Por eso hemos planteado el proceso de selección en estas fases:
-- 📝 Enviar formulario (5-10 minutos)
+- 📝 [Enviar este formulario](https://forms.gle/xfwNYn6PPJognXkw9) (5-10 minutos)
 - 🤝 Entrevista rápida para conocernos (20-30 minutos)
 - 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora). 
     - No pedimos prueba técnica, sabemos que no todo el mundo puede dedicar dos días a desarrollar una prueba técnica en casa y no queremos dejar a nadie fuera.
