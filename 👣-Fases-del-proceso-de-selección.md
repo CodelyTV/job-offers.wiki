@@ -13,15 +13,15 @@ Si te interesan las ofertas, **aún estás a tiempo**. El lunes 15 de febrero se
 
 - [🤔 Por qué hacer esto público](#-por-qué-hacer-esto-público)
 - [🦶 Fases del proceso de selección de Codely](#-fases-del-proceso-de-selección-de-codely)
-  * [✍️ Enviar formulario (fase actual)](#%EF%B8%8F-enviar-formulario-fase-actual)
-    + [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
-      - [✋ Filtrado inicial](#-filtrado-inicial)
-      - [🔝 Priorización](#-priorización)
-  * [👂 Entrevistas](#-entrevistas)
-    + [👋 Toma de contacto](#-toma-de-contacto)
-    + [💻 Review técnica](#-review-técnica)
-    + [🎩 Entrevista final](#-entrevista-final)
-  * [📜 Oferta formal](#-oferta-formal)
+    1. [✍️ Enviar formulario (fase actual)](#%EF%B8%8F-enviar-formulario-fase-actual)
+        + [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
+            - [✋ Filtrado inicial](#-filtrado-inicial)
+            - [🔝 Priorización](#-priorización)
+    2. [👂 Entrevistas](#-entrevistas)
+        1. [👋 Toma de contacto](#-toma-de-contacto)
+        2. [💻 Review técnica](#-review-técnica)
+        3. [🎩 Entrevista final](#-entrevista-final)
+    3. [📜 Oferta formal](#-oferta-formal)
 - [🔜 Siguientes pasos](#-siguientes-pasos)
 
 ## 🤔 Por qué hacer esto público
@@ -51,13 +51,13 @@ Tal y como detallamos en [las ofertas de empleo](https://github.com/CodelyTV/job
 En base a este criterio, planteamos el proceso en estas 3 fases principales:
 
 1. [✍️ Enviar formulario (fase actual)](#%EF%B8%8F-enviar-formulario-fase-actual)
-  - [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
-    - [✋ Filtrado inicial](#-filtrado-inicial)
-    - [🔝 Priorización](#-priorización)
+    * [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
+      + [✋ Filtrado inicial](#-filtrado-inicial)
+      + [🔝 Priorización](#-priorización)
 2. [👂 Entrevistas](#-entrevistas)
-  1. [👋 Toma de contacto](#-toma-de-contacto)
-  2. [💻 Review técnica](#-review-técnica)
-  3. [🎩 Entrevista final](#-entrevista-final)
+    1. [👋 Toma de contacto](#-toma-de-contacto)
+    2. [💻 Review técnica](#-review-técnica)
+    3. [🎩 Entrevista final](#-entrevista-final)
 3. [📜 Oferta formal](#-oferta-formal)
 
 Entremos al detalle por tanto de cada una de estas fases tal y como comentábamos:
