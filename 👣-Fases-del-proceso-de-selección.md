@@ -1,19 +1,28 @@
+## 🤟 Estado actual (actualización 2021-02-18)
+
+- 🔐 Ya hemos cerrado el formulario para aplicar a las ofertas
+- 🙌 Agradecimiento infinito por la acogida de las ofertas
+- 👋 Nos encontramos realizando las primeras entrevistas de toma de contacto y acabando de priorizar las candidaturas que nos han llegado
+- 👍 Conclusión: A pesar de que no hayas recibido ningún email por nuestra parte no quiere decir que no sigues en el proceso
+
+## {▸} Contexto
+
 ¡Buenas! 👋
 
-Hace un par de semanas [anunciamos las 2 primeras ofertas de trabajo públicas](https://www.youtube.com/watch?v=fEtxdqIcvHw) para Codely, y la semana pasada hacíamos un [directo respondiendo las preguntas que nos llegaban](https://www.youtube.com/watch?v=KFaHCu7kNcE) 😊
+El 28 de enero [anunciamos las 2 primeras ofertas de trabajo públicas](https://www.youtube.com/watch?v=fEtxdqIcvHw) para Codely, y a la semana hacíamos un [directo respondiendo las preguntas que nos llegaban](https://www.youtube.com/watch?v=KFaHCu7kNcE) 😊
 
-Esta semana queremos ir un pasito más allá y hacer público otro aspecto más del proceso de selección: *Qué fases tiene el proceso de selección* 🤟
+En este caso queremos ir un pasito más allá y hacer público otro aspecto más del proceso de selección: *Qué fases tiene el proceso de selección* 🤟
 
-Si te interesan las ofertas, **aún estás a tiempo**. El lunes 15 de febrero será cuando cerremos el formulario para aplicar. Hasta entonces, aquí tienes 👇
+Si quieres echarle un vistazo a las ofertas, las tienes en:
 
-- ✍️ [Aplicar como backend](https://forms.gle/xfwNYn6PPJognXkw9)
-- ✍️ [Aplicar como frontend](https://forms.gle/8ToUTj3Yswjp8nng7)
+- [🧱 Oferta backend](Backend-Software-Engineer.md)
+- [🌈 Oferta frontend](Frontend-Software-Engineer.md)
 
 ¡Al turrón!
 
 - [🤔 Por qué hacer esto público](#-por-qué-hacer-esto-público)
 - [🦶 Fases del proceso de selección de Codely](#-fases-del-proceso-de-selección-de-codely)
-    1. [✍️ Enviar formulario (fase actual)](#%EF%B8%8F-enviar-formulario-fase-actual)
+    1. [✍️ Enviar formulario](#%EF%B8%8F-enviar-formulario)
         + [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
             - [✋ Filtrado inicial](#-filtrado-inicial)
             - [🔝 Priorización](#-priorización)
@@ -50,10 +59,10 @@ Tal y como detallamos en [las ofertas de empleo](https://github.com/CodelyTV/job
 
 En base a este criterio, planteamos el proceso en estas 3 fases principales:
 
-1. [✍️ Enviar formulario (fase actual)](#%EF%B8%8F-enviar-formulario-fase-actual)
+1. [✍️ Enviar formulario](#%EF%B8%8F-enviar-formulario)
     * [👀 Filtrado por parte de Codely](#-filtrado-por-parte-de-codely)
-      + [✋ Filtrado inicial](#-filtrado-inicial)
-      + [🔝 Priorización](#-priorización)
+        + [✋ Filtrado inicial](#-filtrado-inicial)
+        + [🔝 Priorización](#-priorización)
 2. [👂 Entrevistas](#-entrevistas)
     1. [👋 Toma de contacto](#-toma-de-contacto)
     2. [💻 Review técnica](#-review-técnica)
@@ -62,15 +71,12 @@ En base a este criterio, planteamos el proceso en estas 3 fases principales:
 
 Entremos al detalle por tanto de cada una de estas fases tal y como comentábamos:
 
-### ✍️ Enviar formulario (fase actual)
+### ✍️ Enviar formulario
 
 - Objetivo: Mostrar interés y permitir filtrado inicial
 - Tiempo estimado a dedicar por parte de las personas candidatas: ~10 minutos
 - Fecha del [anuncio](https://www.youtube.com/watch?v=fEtxdqIcvHw): 2021/01/28
 - Fecha límite para enviar el formulario: 2021/02/15
-- Los formularios son:
-    - [Aplicar como backend](https://forms.gle/xfwNYn6PPJognXkw9)
-    - [Aplicar como frontend](https://forms.gle/8ToUTj3Yswjp8nng7)
 
 Aquí la tarea por nuestra parte es la de filtrar todas las posibles candidaturas para reducir el número de personas que pasarán a la siguiente fase.
 
@@ -116,103 +122,103 @@ A continuación el listado de criterios donde también encontraréis incluso có
 
 <details>
   <summary>💻 Experiencia desarrollando producto</summary>
-  
-  Manual en base a CV y reto a destacar:  
-  - `0`: No  
-  - `1`: Sí
+
+Manual en base a CV y reto a destacar:
+- `0`: No
+- `1`: Sí
 </details>
 <details>
   <summary>🤝 Experiencia trabajando en equipo</summary>
-  
-  Automático:  
-  - `0`: -3 años
-  - `0.5`: 3 a 5 años
-  - `1`: 5 a 10 años
-  - `1`: >10 años
+
+Automático:
+- `0`: -3 años
+- `0.5`: 3 a 5 años
+- `1`: 5 a 10 años
+- `1`: >10 años
 </details>
 <details>
   <summary>🧑‍🏫 Experiencia generando contenido</summary>
-  
-  Manual en base a respuesta abierta form:
-  - `0`: No
-  - `0.25`: Charlas tech internas en empresa o sobre temas no tech
-  - `0.5`: Charla tech en eventos públicos
-  - `1`: Streamings/canal YouTube/cursos tech
+
+Manual en base a respuesta abierta form:
+- `0`: No
+- `0.25`: Charlas tech internas en empresa o sobre temas no tech
+- `0.5`: Charla tech en eventos públicos
+- `1`: Streamings/canal YouTube/cursos tech
 </details>
 <details>
   <summary>🔷 Experiencia con TypeScript</summary>
 
-  Automático:
-  - `0`: No lo he tocado nunca
-  - `0.5`: He hecho alguna prueba pero no he trabajado con TS en producción
-  - `1`: Sí, habitualmente
+Automático:
+- `0`: No lo he tocado nunca
+- `0.5`: He hecho alguna prueba pero no he trabajado con TS en producción
+- `1`: Sí, habitualmente
 </details>
 <details>
   <summary>🗣️ Nivel de inglés</summary>
 
-  Automático:
-  - `0`: Bajo (tengo dificultades para entenderlo, hablarlo y escribirlo)
-  - `0.5`: Medio (lo entiendo pero lo hablo/escribo regular)
-  - `1`: Alto (escribo, hablo y entiendo bien)
+Automático:
+- `0`: Bajo (tengo dificultades para entenderlo, hablarlo y escribirlo)
+- `0.5`: Medio (lo entiendo pero lo hablo/escribo regular)
+- `1`: Alto (escribo, hablo y entiendo bien)
 </details>
 <details>
   <summary>🌈 Añade diversidad cultural</summary>
 
-  Manual:
-  - `0`: Similar a lo común en entorno técnico: Hombre caucásico edad alrededor de los 30
-  - `1`: Puede ser una referencia para colectivos infrarepresentados en entornos técnicos que anime a que se sumen o sigan en esta profesión
+Manual:
+- `0`: Similar a lo común en entorno técnico: Hombre caucásico edad alrededor de los 30
+- `1`: Puede ser una referencia para colectivos infrarepresentados en entornos técnicos que anime a que se sumen o sigan en esta profesión
 </details>
 <details>
   <summary>👑 Añade diversidad de conocimiento</summary>
 
-  Manual:
-  - En el caso de la oferta de perfil más backend:
+Manual:
+- En el caso de la oferta de perfil más backend:
     - `0`: PHP background
     - `1`: Cualquier otro stack (especialmente interesantes TypeScript, .Net, C#)
-  - En el caso de la oferta de perfil más frontend:
-    - `0`: Vue, CSS  
-    - `0.5`: Angular  
+- En el caso de la oferta de perfil más frontend:
+    - `0`: Vue, CSS
+    - `0.5`: Angular
     - `1`: Cualquier otro stack (especialmente interesantes TypeScript, React)
 </details>
 <details>
   <summary>💡 Interés en producto (cursos/streaming)</summary>
 
-  Manual:
-  - `0`: No consume contenido
-  - `1`: Ha hecho cursos online y se forma en su día a día o sigue a streamers tech en Youtube/Twitch
+Manual:
+- `0`: No consume contenido
+- `1`: Ha hecho cursos online y se forma en su día a día o sigue a streamers tech en Youtube/Twitch
 </details>
 <details>
   <summary>🗺️ Bcn o cercanías</summary>
 
-  Manual:
-  - `0`: Otras CCAA
-  - `0.5`: Cat
-  - `1`: Bcn provincia
+Manual:
+- `0`: Otras CCAA
+- `0.5`: Cat
+- `1`: Bcn provincia
 </details>
 <details>
   <summary>👂 Buenas referencias</summary>
 
-  Manual:
-  - `0`: No tenemos buenas referencias
-  - `1`: Tenemos buenas referencias (comentario especificando)
+Manual:
+- `0`: No tenemos buenas referencias
+- `1`: Tenemos buenas referencias (comentario especificando)
 </details>
 <details>
   <summary>🟢 SuperGomet™️</summary>
 
-  Manual:
-  - Cada integrante del equipo tiene una columna (🌶️ Núria, 🧑🏼‍🦱 Nico, 💂🏼 Rafa, 🧔🏻 Javi)
-  - Máximo se pueden dar 10 SuperGomets™️ por integrante del equipo  
-  - Gomet implica:
-    - Tengo una corazonada al respecto de esta persona
-    - Quiero saber más
-    - Me molaría trabajar con esta persona
-    - Me han hablado MUY MUY bien
-  - Implicaciones de dar un gomet: Expresar que molaría hacerle primera entrevista al menos. No quiere decir que sí o sí se vaya a hacer
+Manual:
+- Cada integrante del equipo tiene una columna (🌶️ Núria, 🧑🏼‍🦱 Nico, 💂🏼 Rafa, 🧔🏻 Javi)
+- Máximo se pueden dar 10 SuperGomets™️ por integrante del equipo
+- Gomet implica:
+  - Tengo una corazonada al respecto de esta persona
+  - Quiero saber más
+  - Me molaría trabajar con esta persona
+  - Me han hablado MUY MUY bien
+- Implicaciones de dar un gomet: Expresar que molaría hacerle primera entrevista al menos. No quiere decir que sí o sí se vaya a hacer
 </details>
 
 ```diff
 + 🤝 Consideración importante:
-+ 
++
 + Si hay una persona no cumple con *alguno* de los criterios de priorización **no se ve penalizada**
 ```
 
@@ -225,7 +231,7 @@ A continuación el listado de criterios donde también encontraréis incluso có
 
 ```diff
 + 💡 Estás viendo un documento _vivo_
-+ 
++
 + Iremos detallando aún más cada una de las fases a medida que avancemos en el proceso
 + Por esto encontrarás fases con un mayor nivel de detalle que otras 😊
 ```

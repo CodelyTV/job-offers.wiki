@@ -1,3 +1,7 @@
+> 🚀 Ya hemos cerrado el periodo para aplicar a las ofertas.
+>
+> En el [apartado sobre las fases del proceso de selección](👣-Fases-del-proceso-de-selección.md) tienes toda la información actualizada.
+
 ## {▸} Contexto
 
 - 🌱 Codely [empezó hace más de 5 años](https://www.youtube.com/watch?v=Abs4nj5OccA) con Javi & Rafa como un canal de Youtube para difundir conocimientos de programación. Además, nos pusimos unos meses después a hacer formaciones tech en empresas
@@ -48,7 +52,7 @@
 
 ## 🕺 Con quién lo harás
 
-![Equipo actual de Codely](https://github.com/CodelyTV/job-offers/raw/master/codely-hawaiians.jpg)
+![Equipo actual de Codely](img/codely-hawaiians.jpg)
 
 ### [🧑🏼‍🦱 Nico Bour](https://linkedin.com/in/nicobour)
 
@@ -109,11 +113,8 @@
     - 23 días laborables + día cumpleaños
     - 40 horas semanales - mínimo 3h/día coincidiendo
 
-## 🔜 ¿Cómo es el proceso de selección?
-Pedimos el tiempo que estamos dispuestos a dar a cambio, por eso hemos planteado el proceso en estas fases:
-- 📝 [Enviar este formulario](https://forms.gle/8ToUTj3Yswjp8nng7) (5-10 minutos)
-- 🤝 Entrevista rápida para conocernos (20-30 minutos)
-- 🧑‍💻 Review técnica: Te enseñaremos código y haremos una review juntos (1 hora)
-    - No pedimos prueba técnica, sabemos que no todo el mundo puede dedicar dos días a desarrollar una prueba técnica en casa y no queremos dejar a nadie fuera.
-- 🎩 Entrevista final: formalizar y pulir los términos (1 hora)
-- 📜 Oferta formal
+## 👣 ¿Cómo es el proceso de selección?
+
+En el [apartado sobre las fases del proceso de selección](👣-Fases-del-proceso-de-selección.md) tienes todo detallado.
+
+Si tienes cualquier duda, puedes contactar con nosotros en jobs@codely.tv 😊
