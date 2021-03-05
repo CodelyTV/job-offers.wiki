@@ -248,7 +248,7 @@ Manual:
 
 #### 💻 Review técnica
 
-- Tiempo: 60-90 minutos
+- Tiempo: 60 minutos
 - Objetivos:
     - Validar aptitudes técnicas
     - Capacidad de expresarse
@@ -256,7 +256,7 @@ Manual:
 - Quién valorará por parte de Codely:
     - Backend: Javi+Rafa
     - Frontend Javi/Rafa + Núria
-- Fechas *estimadas* de las entrevistas: 2021/02/22 - 2021/03/04
+- Fechas *estimadas* de las entrevistas: 2021/03/01 - 2021/03/05
 - Consideraciones:
     - No pedimos prueba técnica ya que sabemos que no todo el mundo puede dedicar dos días a desarrollar un ejercicio en casa y no queremos dejar a nadie fuera sesgando por el hecho de tener esta posibilidad
     - En el otro lado de la balanza nos encontramos con la posibilidad de que cumplir el objetivo de esta reunión únicamente dependiendo de la suerte del directo pueda jugar una mala pasada (el ejemplo de código que mostramos por nuestra parte no es el más adecuado, tienes un mal día, los nervios, etc). Por este motivo, daremos la alternativa a que, de forma opcional, la persona candidata prepare la solución a un ejercicio a comentar durante la entrevista
@@ -271,11 +271,11 @@ Manual:
     - Aclarar dudas
     - Detalles logísticos contratación
     - Misión y Visión
-- Fechas *estimadas* de las entrevistas: 2021/03/01 - 2021/03/10
+- Fechas *estimadas* de las entrevistas: 2021/03/09 - 2021/03/12
 
 ### 📜 Oferta formal
 
-- Fechas *estimadas*: 2021/03/05 - 2021/03/12
+- Fechas *estimadas*: 2021/03/12 - 2021/03/16
 
 ## 🔜 Siguientes pasos
 
