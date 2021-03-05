@@ -248,20 +248,43 @@ Manual:
 
 #### 💻 Review técnica
 
-- Tiempo: 60 minutos
+- Tiempo: ~60 minutos
 - Objetivos:
     - Validar aptitudes técnicas
     - Capacidad de expresarse
     - Soft skills trabajando en equipo
-- Quién valorará por parte de Codely:
-    - Backend: Javi+Rafa
-    - Frontend Javi/Rafa + Núria
+- Quién valorará por parte de Codely: 2 personas entre Javi, Rafa y Núria
 - Fechas *estimadas* de las entrevistas: 2021/03/01 - 2021/03/05
 - Consideraciones:
     - No pedimos prueba técnica ya que sabemos que no todo el mundo puede dedicar dos días a desarrollar un ejercicio en casa y no queremos dejar a nadie fuera sesgando por el hecho de tener esta posibilidad
-    - En el otro lado de la balanza nos encontramos con la posibilidad de que cumplir el objetivo de esta reunión únicamente dependiendo de la suerte del directo pueda jugar una mala pasada (el ejemplo de código que mostramos por nuestra parte no es el más adecuado, tienes un mal día, los nervios, etc). Por este motivo, daremos la alternativa a que, de forma opcional, la persona candidata prepare la solución a un ejercicio a comentar durante la entrevista
-    - En ningún caso el hecho de optar por no hacer el ejercicio previo se valorará negativamente
+    - En el otro lado de la balanza nos encontramos con la posibilidad de que cumplir el objetivo de esta reunión únicamente dependiendo de la suerte del directo pueda jugar una mala pasada (el ejemplo de código que mostramos por nuestra parte no es el más adecuado, tienes un mal día, los nervios, etc)
+    - Por este motivo, enviaremos el código base de la prueba con más de 3 días de antelación para poderle echar un vistazo ni que sea en 30 minutos antes de la prueba y así tener unos mínimos a los que agarrarse
     - La idea de dar a elegir al respecto de la validación técnica es gracias al feedback de [Jorge](https://twitter.com/flipper83) de [Karumi](https://twitter.com/gokarumi) que nos dedicó un rato dándonos un poco de Hamorcito 😊 🙌
+
+#### En qué consiste la prueba Codely Honeypot™️
+Te enviaremos una mini-aplicación (*Codely Honeypot™️*) con un mínimo de 3 días de antelación para que le puedas echar un vistazo, y contarnos en la videollamada **cómo la mejorarías**.
+
+La aplicación tiene **parte frontend y backend** para dar libertad y que puedas centrarte en las partes que más experiencia tengas, sin perder oportunidad de comentar aspectos complementarios. Si tendemos como equipo a ser perfiles multidisciplinares, tiene sentido que valoremos este aspecto en la propia prueba 😊
+
+**Llevarás tú el ritmo de la videollamada**. Las 2 personas de Codely lo único que haremos será ir preguntándote las cosas que nos resulten curiosas para que puedas profundizar al respecto. El enfoque es el mismo que en los vídeos de Codely: Conversación entre integrantes de un equipo 🤝
+
+```diff
+! 👆 Importante: NO implementes las propuestas de mejora que identifiques
+```
+
+#### Qué valoraremos
+
+A nivel técnico, lo que más valoraremos es la preocupación y conocimientos sobre:
+
+- 🏗️ Argumentación de las decisiones a nivel de diseño y arquitectura
+- ♻️ Planteamiento de la estrategia de testing
+- 🤝 Costumbre de trabajo en equipo
+
+A nivel de capacidad de expresarse, valoraremos que mientras comentamos los puntos anteriores, se dan las siguientes características:
+
+- ⚡ Transmites motivación por lo que explicas
+- 🧑‍🏫 Explicación fluida y comprensible, podrías dar un curso de lo que estás explicando
+- 🗺️ Ver trazas de experiencias reales aplicando esos concepto (problemas que te hayas enfrentado al poner eso en prod)
 
 #### 🎩 Entrevista final
 
