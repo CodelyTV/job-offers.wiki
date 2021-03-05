@@ -1,9 +1,9 @@
-## 🤟 Estado actual (actualización 2021-02-18)
+## 🤟 Estado actual (actualización 2021-03-05)
 
 - 🔐 Ya hemos cerrado el formulario para aplicar a las ofertas
 - 🙌 Agradecimiento infinito por la acogida de las ofertas
-- 👋 Nos encontramos realizando las primeras entrevistas de toma de contacto y acabando de priorizar las candidaturas que nos han llegado
-- 👍 Conclusión: A pesar de que no hayas recibido ningún email por nuestra parte no quiere decir que no sigues en el proceso
+- 👋 Hemos realizado las entrevistas de toma de contacto y estamos acabando las reviews técnicas
+- 👍 Te hemos notificado si no sigues en el proceso. Si no es así, por favor, contáctanos
 
 ## {▸} Contexto
 
