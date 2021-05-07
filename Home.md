@@ -4,6 +4,8 @@ Aquí puedes ver qué ofertas de trabajo estamos gestionando actualmente.
 
 ## Posiciones abiertas
 
+## Posiciones cerradas
+
 * 🌈 [Frontend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Frontend-Software-Engineer)
 * 🧱 [Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer)
 
