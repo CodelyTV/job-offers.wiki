@@ -1,6 +1,6 @@
 > 🚀 Ya hemos cerrado el periodo para aplicar a las ofertas.
 >
-> En el [apartado sobre las fases del proceso de selección](👣-Fases-del-proceso-de-selección.md) tienes toda la información actualizada.
+> En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
 
 ## {▸} Contexto
 

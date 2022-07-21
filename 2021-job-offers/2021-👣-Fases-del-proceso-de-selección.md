@@ -1,5 +1,9 @@
 ## 🤟 Actualizaciones
 
+### Actualización 2022-07-21
+
+🎉 Hemos abierto nuevas ofertas de empleo. En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
+
 ### Actualización 2021-03-16
 
 ✅ Gracias a este proceso han acabado entrando a Codely:
@@ -24,8 +28,8 @@ En este caso queremos ir un pasito más allá y hacer público otro aspecto más
 
 Si quieres echarle un vistazo a las ofertas, las tienes en:
 
-- [🧱 Oferta backend](Backend-Software-Engineer.md)
-- [🌈 Oferta frontend](Frontend-Software-Engineer.md)
+- [🧱 Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/2021-Backend-Software-Engineer)
+- [🌈 Frontend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/2021-Frontend-Software-Engineer)
 
 ¡Al turrón!
 
