@@ -1,10 +1,12 @@
 ![¿Quieres trabajar en Codely?](img/codely-job-offers-header.jpg)
 
+👋 ¡Buenas!
+
+Si quieres hacerte una idea rápida de las ofertas y ver las caras de la gente con la que trabajarías, aquí vídeo de presentación 😊:
+
 [![Vídeo de presentación de las ofertas](img/codely-team.gif)](https://vimeo.com/731833654/59b0368994)
 
 ## <🍍> Contexto
-
-¡Buenas! 👋
 
 Tal y como hicimos con [el proceso de selección del año pasado](https://github.com/CodelyTV/job-offers/wiki/2021-job-offers/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n), en esta ocasión también queremos mantener un compromiso público a nivel de transparencia e ir un pasito más allá en cuanto a procesos de selección se refiere. Te presentamos las fases del proceso de selección 😊
 
