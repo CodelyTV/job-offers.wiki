@@ -1,6 +1,6 @@
 ![¿Quieres trabajar en Codely?](img/codely-job-offers-header.jpg)
 
-https://user-images.githubusercontent.com/986235/180200918-84e78138-a891-4eaa-bf3c-a87ac11f4ad7.mp4
+[![Vídeo de presentación de las ofertas](img/codely-team.gif)](https://vimeo.com/731833654/59b0368994)
 
 ## <🍍> Contexto
 

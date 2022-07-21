@@ -1,6 +1,6 @@
 ![Frontend Software Engineer](img/frontend-software-engineer-header.jpg)
 
-https://user-images.githubusercontent.com/986235/180200918-84e78138-a891-4eaa-bf3c-a87ac11f4ad7.mp4
+[![Vídeo de presentación de las ofertas](img/codely-team.gif)](https://vimeo.com/731833654/59b0368994)
 
 ## <🍍> Contexto
 
@@ -20,7 +20,7 @@ https://user-images.githubusercontent.com/986235/180200918-84e78138-a891-4eaa-bf
   - **Reducimos jerarquía y burocracia** en el proceso de toma de decisiones. Si cuadra, palante
   - **Transparencia** como pilar: Cuentas y sueldos públicos, procesos de decisiones colaborativos, comunicación pública por defecto…
   - Somos **gente abierta de mente** que no nos cerramos a trabajar con ninguna tecnología o ecosistema (no techbros odia-JavaScript 🙅‍♀️)
-  - **Valoramos las cosas bien hechas.** [Esto no tiene que ver con el flipadismo](https://mobile.twitter.com/imendez_dev/status/1328296473000357888): Buscamos enfoques pragmáticos adaptándonos al contexto (no esperes 10M peticiones/seg -a día de hoy- ✌️😎)
+  - **Valoramos las cosas bien hechas.** [Esto no tiene que ver con el flipadismo](https://twitter.com/imendez_dev/status/1328296473000357888): Buscamos enfoques pragmáticos adaptándonos al contexto (no esperes 10M peticiones/seg -a día de hoy- ✌️😎)
 
 ## 🔮 A dónde vamos
 
@@ -29,7 +29,7 @@ https://user-images.githubusercontent.com/986235/180200918-84e78138-a891-4eaa-bf
   - Nos centramos en contenido de frontend, backend, tooling, UX…
 - ✨ Plataforma propia
   - Hasta ahora usamos una plataforma de cursos externa que nos ha permitido llegar hasta donde estamos, pero nos limita a la hora de enfocarnos hacia donde queremos llegar
-  - A día de hoy tenemos en producción la aplicación Next.js en Vercel para servir [la home](http://codely.com/) y [algunas landings](https://codely.com/empresas)
+  - A día de hoy tenemos en producción la aplicación Next.js en Vercel para servir [la home](https://codely.com) y [algunas landings](https://codely.com/empresas)
   - Actualmente estamos trabajando en el backoffice para que empresas puedan gestionar sus licencias y ver las estadísticas de uso
   - Objetivo final: Pasar de un listado de cursos a una plataforma de formación que te acompañe a lo largo de tu carrera como developer
 - 😶‍🌫️ Proyecto súper secreto Area834725
@@ -124,7 +124,7 @@ Cofundador de Codely. Siempre me han interesado las buenas prácticas de program
 - 🍱 Haber trabajado con una aplicación con frontend basado en componentes: Da igual si React, Vue o Angular, sabemos que si tienes suficiente experiencia con uno, puedes aprender cualquier otro con facilidad
 - 🏗️ Arquitectura en aplicaciones JavaScript: Haber trabajado creando aplicaciones complejas que sean mantenibles cuestionando el por qué de su arquitectura
 - 🔁 Experiencia manteniendo producto iterando a lo largo del tiempo
-- 🚀 Haber pasado el pico de [la curva de flipadismo](https://mobile.twitter.com/imendez_dev/status/1328296473000357888) y buscar enfoques pragmáticos adaptados al contexto
+- 🚀 Haber pasado el pico de [la curva de flipadismo](https://twitter.com/imendez_dev/status/1328296473000357888) y buscar enfoques pragmáticos adaptados al contexto
 - 🎥 Interés por compartir conocimiento con la comunidad técnica
 - 🫖 Inglés nivel programación: Capacidad de reportar bugs, documentar progreso, leer artículos y ver charlas en inglés
 - ☣️ Toxicidad fuera: No queremos ni rockstars, ni ninjas, ni jedis, ni Doraemons (bueno, si eres Doraemon sí)
@@ -176,7 +176,7 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
 
 ## 📤  ¿Cómo aplicar?
 
-👉 [Formulario para aplicar a la oferta de Backend Software Engineer](https://bit.ly/front-aplicar)
+👉 [Formulario para aplicar a la oferta de Frontend Software Engineer](https://bit.ly/front-aplicar)
 
 ☝️ Si por el contrario, tienes más experiencia en temas de backend, te recomendamos que le eches un ojo a la [oferta de trabajo como Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer) 😊
 
