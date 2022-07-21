@@ -160,7 +160,7 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
   - Incluye setup de grabación desde casa valorado en 3.500 € (cámara, micro, croma, focos, etc)
 - 💰 Rango salarial:
   - 40.000-50.000 € fijos
-  - +1.000-2.000k € bonus
+  - +1.000-2.000 € bonus
   - +1.000 € adicionales a “los cacharros del setup” para mejorar tu espacio de trabajo
   - +1.000 € al año para formación (decides dónde donarlo si no lo usas)
 - 🏔️ Vacaciones anuales:
