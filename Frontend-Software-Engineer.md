@@ -171,7 +171,7 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
   - Total: 24-27 días
 - 🎟️ Retribución flexible (no pagas IRPF) en:
   - Transporte
-  - Guardería
+  - Escuela infantil
   - Restaurantes (hasta 9 €/día)
 - 🕑 Horario:
   - 40 horas semanales
