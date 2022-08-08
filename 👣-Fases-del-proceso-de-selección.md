@@ -46,7 +46,7 @@ En base a este criterio, planteamos el proceso en estas **4 fases** principales 
 1. [✍️ Enviar formulario](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#%EF%B8%8F-enviar-formulario)
 2. [👋 Entrevista de toma de contacto](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#-entrevista-de-toma-de-contacto)
 3. [💻 Entrevista técnica](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#-entrevista-t%C3%A9cnica)
-4. 🤝 Presentación de la oferta
+4. [🤝 Presentación de la oferta](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#-presentaci%C3%B3n-de-la-oferta)
 
 Detalle de cada fase:
 
