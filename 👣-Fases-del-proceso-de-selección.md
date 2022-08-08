@@ -43,9 +43,9 @@ Tal y como detallamos en [las ofertas de empleo](https://github.com/CodelyTV/job
 
 En base a este criterio, planteamos el proceso en estas **4 fases** principales con **sólo 2 entrevistas** donde realmente se valorará si continúas en el proceso o no:
 
-1. [✍️ Enviar formulario](https://www.notion.so/Fases-del-proceso-d7cdd3cc12654a25aaf984e68bf5c691)
-2. [👋 Entrevista de toma de contacto](https://www.notion.so/Fases-del-proceso-d7cdd3cc12654a25aaf984e68bf5c691)
-3. [💻 Entrevista técnica](https://www.notion.so/Fases-del-proceso-d7cdd3cc12654a25aaf984e68bf5c691)
+1. [✍️ Enviar formulario](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#%EF%B8%8F-enviar-formulario)
+2. [👋 Entrevista de toma de contacto](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#-entrevista-de-toma-de-contacto)
+3. [💻 Entrevista técnica](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n#-entrevista-t%C3%A9cnica)
 4. 🤝 Presentación de la oferta
 
 Detalle de cada fase:
