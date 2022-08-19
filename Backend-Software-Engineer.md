@@ -138,7 +138,7 @@ Cofundador de Codely. Siempre me han interesado las buenas prácticas de program
 
 ## 🤏 Nice to have
 
-☝️ Esto no son requisitos indispensables, si no cosas que nos harán decantarnos por una persona u otra en caso de que ambas cumplan los requisitos anteriores.
+☝️ Esto no son requisitos indispensables, sino cosas que nos harán decantarnos por una persona u otra en caso de que ambas cumplan los requisitos anteriores.
 
 A nivel técnico, experiencia manteniendo aplicaciones en producción basadas en:
 
