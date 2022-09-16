@@ -1,7 +1,3 @@
-> 🚀 Ya hemos cerrado el periodo para aplicar a las ofertas.
->
-> En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
-
 ![Backend Software Engineer](img/backend-software-engineer-header.jpg)
 
 👋 ¡Buenas!
