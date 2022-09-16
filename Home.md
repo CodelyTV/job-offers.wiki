@@ -4,7 +4,6 @@
 
 Aquí las ofertas de trabajo que tenemos para este año 2022. Cualquier duda que te surja puedes mandarnos un email a jobs@codely.tv y te responderemos lo antes posible 😊
 
-- 🌈 [Frontend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Frontend-Software-Engineer)
 - 🧱 [Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer)
 - 👣 [Fases del proceso de selección](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n)
 
