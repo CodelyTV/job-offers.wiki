@@ -1,6 +1,6 @@
-> 🚀 Ya hemos cerrado el periodo para aplicar a las ofertas.
->
-> En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
+## 🤟 Nuevas ofertas de empleo
+
+Estás viendo el proceso que hicimos en 2021. Desde entonces hemos abierto nuevas ofertas de empleo que puedes ver en la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) 😊
 
 ## {▸} Contexto
 
@@ -108,6 +108,6 @@
 
 ## 👣 ¿Cómo es el proceso de selección?
 
-En el [apartado sobre las fases del proceso de selección](👣-Fases-del-proceso-de-selección.md) tienes todo detallado.
+En el [apartado sobre las fases del proceso de selección](https://github.com/CodelyTV/job-offers/wiki/2021-%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n) tienes todo detallado.
 
 Si tienes cualquier duda, puedes contactar con nosotros en jobs@codely.tv 😊

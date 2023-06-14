@@ -1,22 +1,6 @@
-## 🤟 Actualizaciones
+## 🤟 Nuevas ofertas de empleo
 
-### Actualización 2022-07-21
-
-🎉 Hemos abierto nuevas ofertas de empleo. En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
-
-### Actualización 2021-03-16
-
-✅ Gracias a este proceso han acabado entrando a Codely:
-
-- 👨‍🌾 [Dani Santamaría](https://twitter.com/dsantaka)
-- 🍺 [Isma Navarro](https://twitter.com/ismanapa)
-
-### Actualización 2021-03-05
-
-- 🔐 Ya hemos cerrado el formulario para aplicar a las ofertas
-- 🙌 Agradecimiento infinito por la acogida de las ofertas
-- 👋 Hemos realizado las entrevistas de toma de contacto y estamos acabando las reviews técnicas
-- 👍 Te hemos notificado si no sigues en el proceso. Si no es así, por favor, contáctanos
+Estás viendo el proceso que hicimos en 2021. Desde entonces hemos abierto nuevas ofertas de empleo que puedes ver en la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) 😊
 
 ## {▸} Contexto
 
