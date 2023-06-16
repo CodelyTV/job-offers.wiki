@@ -1,36 +1,29 @@
-> 🚀 Ya hemos cerrado el periodo para aplicar a las ofertas.
->
-> En la [página de inicio de la Wiki](https://github.com/CodelyTV/job-offers/wiki) tienes enlaces a las ofertas de trabajo actuales.
-
-![Frontend Software Engineer](img/frontend-software-engineer-header.jpg)
+![Backend Software Engineer](img/backend-software-engineer-header.jpg)
 
 👋 ¡Buenas!
 
-Si quieres hacerte una idea rápida de las ofertas y ver las caras de la gente con la que trabajarías, aquí vídeo de presentación 😊:
-
-[![Vídeo de presentación de las ofertas](img/codely-team.gif)](https://vimeo.com/731833654/59b0368994)
+Le hemos puesto bastante cariño a la redacción de estas ofertas de empleo buscando que **te puedas hacer una idea lo más cercana posible de lo que buscamos**, peeeeero, seguro que aun así nos habremos dejado cosas por especificar. Con lo que por favor, **si cualquier punto genera dudas y no sabes si es un puesto para ti o no, pregunta sin miedo enviando email a [jobs@codely.com](mailto:jobs@codely.com)** 😊
 
 ## <🍍> Contexto
 
-- 🌱 **Codely [empezó hace más de 7 años](https://www.youtube.com/watch?v=Abs4nj5OccA)** con Rafa y Javi como un canal de Youtube. Objetivo: compartir conocimiento y divulgar sobre el mundo del desarrollo sin pretender sentar cátedra. Codely enseña y entretiene FTW 🎩
+- 🌱 **Codely [empezó hace 8 años](https://www.youtube.com/watch?v=Abs4nj5OccA)** con Rafa y Javi como un canal de Youtube. Objetivo: compartir conocimiento y divulgar sobre el mundo del desarrollo sin pretender sentar cátedra. Codely Enseña y Entretiene FTW 🎩
 - 🚀 Viendo la comunidad generada alrededor del canal, **decidimos crear [cursos para gente que ya programa](https://codely.com/cursos)** en su día a día y quiere ir un pasito más allá
-- ✨ A día de **hoy somos un [equipo multidisciplinar de 6 personas](https://github.com/CodelyTV/job-offers/wiki/Frontend-Software-Engineer#-con-qui%C3%A9n-lo-har%C3%A1s)** a las que nos encanta desarrollar y generar contenido en forma de cursos, vídeos y directos
-- 👥 Este año hemos estado sentando las bases en términos de [rebranding](https://twitter.com/CodelyTV/status/1526891536805421057) y desarrollo de la nueva plataforma de cursos. Tenemos **todo listo para poder incorporar a 2 personas más** al equipo que puedan aportar al desarrollo y generación de contenidos
+- ✨ A día de **hoy somos un [equipo multidisciplinar de 6 personas](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer#-con-qui%C3%A9n-lo-har%C3%A1s)** a las que nos encanta desarrollar y generar contenido en forma de cursos, vídeos y directos
+- 👥 Tenemos **todo listo para poder incorporar a 2 personas más** al equipo que puedan aportar al desarrollo de producto propio y la generación de contenidos (ojo, no esperamos que ya sean expertas en ello)
+- 🤼‍ Qué valoramos:
+    - Somos **gente abierta de mente** que no nos cerramos a trabajar con ninguna tecnología o ecosistema (no techbros odia-JavaScript 🙅‍♀️)
+    - **Valoramos las cosas bien hechas.** [Esto no tiene que ver con el flipadismo](https://twitter.com/CodelyTV/status/1661983945347432449): Buscamos enfoques pragmáticos adaptándonos al contexto (no esperes 10M peticiones/seg -a día de hoy- ✌️😎)
+    - **Transparencia** como pilar: Dinero en el banco, lo que entra y lo que sale, sueldos, todo público para poder tener un mayor contexto y así mejor autonomía.
+    - Si quieres ver cuáles son nuestros valores, [aquí el documento completo de Misión, visión y valores de Codely](https://github.com/CodelyTV/job-offers/wiki/Mision-Vision-Valores-de-Codely)
 
 ## 🎯 Momento clave
 
-- 📈 Ya somos **más de 100k subs en YouTube** y lo que hacemos tiene impacto real en personas concretas. No dejamos de publicar contenido abierto sin barrera de entrada económica tanto [en YouTube](https://youtube.com/CodelyTV) o [Twitch](https://twitch.tv/codelytv) como [en GitHub](http://github.com/CodelyTV/)
-- 🏭 A día de hoy ya son muchas las [**empresas que confían en Codely para formarse y fomentar debates**](https://twitter.com/CodelyTV/status/1459107302133407758), tanto es así que algunas apuestan por [auditorías o acompañamientos públicos](https://twitter.com/CodelyTV/status/1542415639125659651)
-- 🤖 Ya hemos automatizado ciertos aspectos de la plataforma actual para solventar carencias que implicaban gestión manual, pero aún **queda mucho trabajo por hacer**
-- 🎥 En **este año hemos conseguido compaginar** un ritmo de generación de contenido sólido con el avance en el desarrollo de producto propio
-- 💪 Conclusión: **MVP validado + semillas sembradas** para SOLIDificar = A tope 😬
-- 🤼‍♂️ Equipo
-  - **Reducimos jerarquía y burocracia** en el proceso de toma de decisiones. Si cuadra, palante
-  - **Transparencia** como pilar: Cuentas y sueldos públicos, procesos de decisiones colaborativos, comunicación pública por defecto…
-  - Somos **gente abierta de mente** que no nos cerramos a trabajar con ninguna tecnología o ecosistema (no techbros odia-JavaScript 🙅‍♀️)
-  - **Valoramos las cosas bien hechas.** [Esto no tiene que ver con el flipadismo](https://twitter.com/imendez_dev/status/1328296473000357888): Buscamos enfoques pragmáticos adaptándonos al contexto (no esperes 10M peticiones/seg -a día de hoy- ✌️😎)
+- 📈 Ya somos **más de 130k subs en YouTube** y lo que hacemos tiene impacto real en personas concretas. No dejamos de publicar contenido abierto sin barrera de entrada económica tanto [en YouTube](https://youtube.com/CodelyTV) o [Twitch](https://twitch.tv/codelytv) como [en GitHub](http://github.com/CodelyTV/)
+- 🏭 A día de hoy ya son muchas las **empresas que confían en Codely para formarse**, tanto es así que algunas apuestan por [auditorías públicas](https://twitter.com/CodelyTV/status/1542415639125659651)
+- 🤖 Proyectos tan top como [AutoGPT](https://twitter.com/CodelyTV/status/1663966494810595335) o [Terraform](https://github.com/hashicorp/terraform-provider-aws/blob/105d934a95b3abe8b4dd692ec09cf335248ff6d7/.github/workflows/pull_requests.yml#L37) usan librerías que hemos hecho como ejemplos de los cursos, y [son útiles para la comunidad](https://twitter.com/Marcos__PR/status/1666710295530668032)
+- 🧚 Este año hemos conseguido desplegar proyectos claves como el [reparto de ingresos](https://www.youtube.com/watch?v=3f6Qy8gWVaU) y publicar cursos top como [Arquitectura Hexagonal en Frontend](https://www.youtube.com/watch?v=eNFAJbWCSww)
 
-## 🔮 A dónde vamos
+## 🔮 A dónde vamos -WIP-
 
 - 🔖 Contenidos
   - Seguir publicando vídeos y cursos yendo más allá del Hello World con un enfoque basado en buenas prácticas y cultura DevOps
@@ -48,7 +41,7 @@ Si quieres hacerte una idea rápida de las ofertas y ver las caras de la gente c
   - Entendemos la exposición que tenemos dentro del sector tecnológico como una oportunidad para apoyar colectivos infrarepresentados en la industria
   - Seguiremos trabajando por ser un equipo diverso por la riqueza que eso representa para el propio equipo y el sector
 
-## 🤔 Qué harás en Codely
+## 🤔 Qué harás en Codely -WIP-
 
 - 💻 Desarrollar:
   - Tomar decisiones técnicas para avanzar en el desarrollo de la plataforma
@@ -59,7 +52,7 @@ Si quieres hacerte una idea rápida de las ofertas y ver las caras de la gente c
   - Cursos completos en [CodelyTV Pro](https://codely.com/cursos)
   - Directos de cosas tech random y repaso de noticias de desarrollo en [Twitch](https://twitch.tv/codelytv)
 
-## 🧰 Cómo lo harás
+## 🧰 Cómo lo harás -WIP-
 
 Actualmente trabajamos con el siguiente conjunto de herramientas o stack. No obstante, porfi porfi porfi, no dejes de aplicar por el hecho de no haber trabajado con alguna de las tecnologías concretas que especificamos 🙏
 
@@ -78,29 +71,27 @@ Actualmente trabajamos con el siguiente conjunto de herramientas o stack. No obs
 
 ## 🕺 Con quién lo harás
 
-### 🎸 Carmen Ansio Ruiz
+### 🤔 Ronny Ancorini
 
-Siempre me he sentido cómoda en equipos multidisciplinares, haciendo de puente entre diseño y desarrollo. He trabajado en empresas muy diversas, consultoría, start-ups, y cliente final. Me encanta compartir conocimiento y Codely es el mix perfecto.
+-WIP-
 
-- [🐦 @carmenansio en Twitter](https://twitter.com/carmenansio)
-- [🐙 @carmenansio en GitHub](https://github.com/carmenansio)
-- [💼 @carmenansio en LinkedIn](https://www.linkedin.com/in/carmenansio/)
+- [🐦 @ronny_ancorini en Twitter](https://twitter.com/ronny_ancorini)
+- [🐙 @ronnyanc en GitHub](https://github.com/ronnyanc)
+- [💼 @ronny-ancorini en LinkedIn](https://www.linkedin.com/in/ronny-ancorini/)
 
-### 🍺 Isma Navarro Páez
+### 🎭 Clau Andina Hernández
 
-Me gusta el desarrollo de software desde el CSS hasta los clusters de Kubernetes. Intento aportar a Codely como guardián del n8n, pesado de TypeScript, y poseedor de cacharros. Custodio datos y anécdotas ya sea en desarrollo o generando contenido. Sí, uso el VSCode con tema claro.
+Diplomada en Turismo y con mucha experiencia en Customer Care. Descubrí el mundo startup en 2020 después de la pandemia desde el área de Support. Me gusta trabajar con el cliente y conocer sus necesidades para poder trasladarlas al equipo aportando la visión de los usuarios. Intento aportar visión de negocio e involucrarme también en el área de la empresa relacionada con Producto. Aunque sigo aprendiendo día a día, mi objetivo es desarrollarme en todos estos ámbitos.
+
+- [💼 @claudia-andina-hernández en LinkedIn](https://www.linkedin.com/in/claudia-andina-hern%C3%A1ndez/)
+
+### 🚀 Isma Navarro Páez
+
+Me gusta el desarrollo de software desde el CSS hasta los clusters de Kubernetes. Intento aportar a Codely como guardián del n8n, pesado de TypeScript, y poseedor de cacharros. Ahora me ha dado por hacer jueguitos. Sí, uso el VSCode con tema claro.
 
 - [🐦 @ismanapa en Twitter](https://twitter.com/ismanapa)
 - [🐙 @ismanapa en GitHub](https://github.com/ismanapa)
 - [💼 @isma-navarro en LinkedIn](https://www.linkedin.com/in/ismael-navarro-p%C3%A1ez-700b2275/)
-
-### 👨‍🌾 Dani Santamaría Cabodevilla
-
-Content Lead. Además de desarrollar software, siempre me ha gustado compartir conocimiento: debates, mentorías, videos, pairings, o cualquier otro formato. En Codely disfruto de estas dos áreas y sigo aprendiendo junto con mis compañeras y la audiencia.
-
-- [🐦 @dsantaka en Twitter](https://twitter.com/dsantaka)
-- [🐙 @santakadev en GitHub](https://github.com/santakadev)
-- [💼 @daniel-santamaria en LinkedIn](https://www.linkedin.com/in/daniel-santamar%C3%ADa-65425886/)
 
 ### 🌶 Núria Soriano Satorres
 
@@ -117,7 +108,7 @@ Cofundador de Codely. He tenido la suerte de trabajar en empresas con un alto tr
 - [🐙 @rgomezcasas en GitHub](https://github.com/rgomezcasas)
 - [💼 @rgomezcasas en LinkedIn](https://linkedin.com/in/rgomezcasas)
 
-### 🧔🏻 Javier Ferrer González
+### 🫧 Javier Ferrer González
 
 Cofundador de Codely. Siempre me han interesado las buenas prácticas de programación, cuestionarme la forma de hacer las cosas, y trabajar en equipo. Tengo la suerte de poder compartir eso cada día en Codely.
 
@@ -130,29 +121,27 @@ Cofundador de Codely. Siempre me han interesado las buenas prácticas de program
 - 🗓️ Mínimo 3 años de experiencia trabajando en equipo
 - ♻️ Costumbre de trabajar con cultura de testing e integración continua
 - 🍱 Haber trabajado con una aplicación con frontend basado en componentes: Da igual si React, Vue o Angular, sabemos que si tienes suficiente experiencia con uno, puedes aprender cualquier otro con facilidad
-- 🏗️ Arquitectura en aplicaciones JavaScript: Haber trabajado creando aplicaciones complejas que sean mantenibles cuestionando el por qué de su arquitectura
 - 🔁 Experiencia manteniendo producto iterando a lo largo del tiempo
-- 🚀 Haber pasado el pico de [la curva de flipadismo](https://twitter.com/imendez_dev/status/1328296473000357888) y buscar enfoques pragmáticos adaptados al contexto
 - 🎥 Interés por compartir conocimiento con la comunidad técnica
 - 🫖 Inglés nivel programación: Capacidad de reportar bugs, documentar progreso, leer artículos y ver charlas en inglés
-- ☣️ Toxicidad fuera: No queremos ni rockstars, ni ninjas, ni jedis, ni Doraemons (bueno, si eres Doraemon sí)
-- 🌈 Perfiles multidisciplinares: En caso de tener un perfil con más experiencia en backend o en frontend, está bien y encaja perfectamente. Lo importante es querer tender hacia un perfil multidisciplinar pudiendo llevar a cabo tareas de forma autónoma pasando por todas las capas (con ayuda del equipassso, obviamente 😊)
+- ☣️ Toxicidad fuera: No queremos rockstars que busquen lucirse públicamente, ni ninjas que estén en el pico de [la curva de flipadismo](https://twitter.com/imendez_dev/status/1328296473000357888). Somos un equipo que prioriza buscar enfoques pragmáticos adaptados al contexto
+- 🌈 Perfiles multidisciplinares: Valoramos querer tender hacia un perfil multidisciplinar pudiendo llevar a cabo tareas de forma autónoma pasando por todo el stack con ayuda del equipassso, obviamente 😊
 - 🗺️ Residiendo en España. A día de hoy no estamos preparados para asumir la complejidad legal y logística de contratar a alguien de fuera de España. Lo sentimos enormemente y trabajaremos para futuras ocasiones en esto
-- 💍 Orientación a cliente: No tener reparo de hacer tareas de soporte a usuarios
 
 ## 🤏 Nice to have
 
-☝️ Esto no son requisitos indispensables, sino cosas que nos harán decantarnos por una persona u otra en caso de que ambas cumplan los requisitos anteriores.
+Esto *NO* son requisitos indispensables, sino aspectos que nos harán decantarnos por una persona u otra en caso de que ambas cumplan los requisitos anteriores.
 
-A nivel técnico, experiencia manteniendo aplicaciones en producción basadas en:
+Experiencia en:
 
 - 🔷 TypeScript
 - ⚛️ React
 - ♠️ Next.js
+- 🏗️ Arquitectura de software: Conocimiento de patrones de diseño y buenas prácticas de arquitectura de software cuestionando cuándo tiene sentido aplicarlas
 
-A nivel de generación de contenido no hace falta que actualmente tengas experiencia haciendo streaming, pero sí valoraremos positivamente cualquier cosilla por pequeña que sea relacionada con dar charlas o facilitar formaciones, sean técnicas o de otro ámbito
+A nivel de generación de contenido no hace falta que actualmente tengas experiencia haciendo streaming, pero sí valoraremos positivamente cualquier cosilla por pequeña que sea relacionada con dar charlas o facilitar formaciones, sean técnicas o de otro ámbito,
 
-## 🤟 Qué ofrecemos
+## 🤟 Qué ofrecemos -WIP-
 
 - 🗺️ Ubicación:
   - Remote first: No dependemos de juntarnos presencialmente ni para grabar ([ejemplo de vídeo conexión Antequera-Sant Boi](https://www.youtube.com/watch?v=hTTkC_fao3A))
@@ -182,16 +171,16 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
   - Horario flexible con el requisito de coincidir 4h al día todo el equipo
   - Nos gusta poder hacer pairing y trabajar en equipo a pesar de fomentar la comunicación asíncrona
 
-## 📤  ¿Cómo aplicar?
+## 📤  ¿Cómo aplicar? -WIP-
 
-👉 [Formulario para aplicar a la oferta de Frontend Software Engineer](https://bit.ly/front-aplicar)
+👉 [Formulario para aplicar a la oferta de Backend Software Engineer](https://bit.ly/back-aplicar)
 
-☝️ Si por el contrario, tienes más experiencia en temas de backend, te recomendamos que le eches un ojo a la [oferta de trabajo como Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer) 😊
+☝️ Si por el contrario, tienes más experiencia en temas de frontend, te recomendamos que le eches un ojo a la [oferta de trabajo como Frontend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Frontend-Software-Engineer) 😊
 
 Lo dicho, tú no te cortes y a la mínima que sientas que este es tu sitio, dale caña 🙌💪🎩
 
-## 👣 ¿Cómo es el proceso de selección?
+## 👣 ¿Cómo es el proceso de selección? -WIP-
 
 En el [apartado sobre las fases del proceso de selección](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n) tienes todo detallado.
 
-Si tienes cualquier duda, estamos a golpe de email en [jobs@codely.tv](mailto:jobs@codely.tv) 😊
+Si tienes cualquier duda, estamos a golpe de email en [jobs@codely.com](mailto:jobs@codely.com) 😊
