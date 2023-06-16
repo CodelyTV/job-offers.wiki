@@ -84,7 +84,7 @@ Siempre me he sentido cómoda en equipos multidisciplinares, haciendo de puente 
 
 - [🐦 @carmenansio en Twitter](https://twitter.com/carmenansio)
 - [🐙 @carmenansio en GitHub](https://github.com/carmenansio)
-- [💼  @carmenansio en LinkedIn](https://www.linkedin.com/in/carmenansio/)
+- [💼 @carmenansio en LinkedIn](https://www.linkedin.com/in/carmenansio/)
 
 ### 🍺 Isma Navarro Páez
 
@@ -92,7 +92,7 @@ Me gusta el desarrollo de software desde el CSS hasta los clusters de Kubernetes
 
 - [🐦 @ismanapa en Twitter](https://twitter.com/ismanapa)
 - [🐙 @ismanapa en GitHub](https://github.com/ismanapa)
-- [💼  @isma-navarro en LinkedIn](https://www.linkedin.com/in/ismael-navarro-p%C3%A1ez-700b2275/)
+- [💼 @isma-navarro en LinkedIn](https://www.linkedin.com/in/ismael-navarro-p%C3%A1ez-700b2275/)
 
 ### 👨‍🌾 Dani Santamaría Cabodevilla
 
@@ -100,7 +100,7 @@ Content Lead. Además de desarrollar software, siempre me ha gustado compartir c
 
 - [🐦 @dsantaka en Twitter](https://twitter.com/dsantaka)
 - [🐙 @santakadev en GitHub](https://github.com/santakadev)
-- [💼  @daniel-santamaria en LinkedIn](https://www.linkedin.com/in/daniel-santamar%C3%ADa-65425886/)
+- [💼 @daniel-santamaria en LinkedIn](https://www.linkedin.com/in/daniel-santamar%C3%ADa-65425886/)
 
 ### 🌶 Núria Soriano Satorres
 
@@ -115,7 +115,7 @@ Cofundador de Codely. He tenido la suerte de trabajar en empresas con un alto tr
 
 - [🐦 @rafaoe en Twitter](https://twitter.com/rafaoe)
 - [🐙 @rgomezcasas en GitHub](https://github.com/rgomezcasas)
-- [💼  @rgomezcasas en LinkedIn](https://linkedin.com/in/rgomezcasas)
+- [💼 @rgomezcasas en LinkedIn](https://linkedin.com/in/rgomezcasas)
 
 ### 🧔🏻 Javier Ferrer González
 
@@ -123,7 +123,7 @@ Cofundador de Codely. Siempre me han interesado las buenas prácticas de program
 
 - [🐦 @JavierCane en Twitter](https://twitter.com/JavierCane)
 - [🐙 @JavierCane en GitHub](https://github.com/JavierCane)
-- [💼  @javiercane en LinkedIn](https://linkedin.com/in/javiercane)
+- [💼 @javiercane en LinkedIn](https://linkedin.com/in/javiercane)
 
 ## ☝️ Requisitos
 
