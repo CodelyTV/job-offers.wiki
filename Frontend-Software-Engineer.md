@@ -73,7 +73,7 @@ Actualmente trabajamos con el siguiente conjunto de herramientas o stack. No obs
 
 ### 🤔 Ronny Ancorini
 
--WIP-
+Descubrí mi gran pasión con mi primer Hello World 😍🧑🏼‍💻 Desde entonces he tenido la suerte de poder trabajar en equipos que perseguían XP y Lean mindset. No me sé decidir entre que me gusta más si solucionar problemas de clientes o compartir lo que voy aprendiendo. Por suerte, en Codely no tengo por qué elegir. Ambas cosas tienen cabida 😊 También me encanta cualquier deporte que se practique con tabla 🏂🏼 jugar al fútbol ⚽ y preparar café ☕
 
 - [🐦 @ronny_ancorini en Twitter](https://twitter.com/ronny_ancorini)
 - [🐙 @ronnyanc en GitHub](https://github.com/ronnyanc)
