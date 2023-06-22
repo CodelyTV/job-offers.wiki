@@ -179,8 +179,8 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
 
 Lo dicho, tú no te cortes y a la mínima que sientas que este es tu sitio, dale caña 🙌💪🎩
 
-## 👣 ¿Cómo es el proceso de selección? -WIP-
+## 👣 ¿Cómo es el proceso de selección?
 
-En el [apartado sobre las fases del proceso de selección](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n) tienes todo detallado.
+En el [apartado sobre las fases del proceso de selección](https://github.com/CodelyTV/job-offers/wiki/%F0%9F%91%A3-Fases-del-proceso-de-selecci%C3%B3n) lo tienes todo detallado.
 
 Si tienes cualquier duda, estamos a golpe de email en [jobs@codely.com](mailto:jobs@codely.com) 😊
