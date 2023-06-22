@@ -171,11 +171,11 @@ A nivel de generación de contenido no hace falta que actualmente tengas experie
   - Horario flexible con el requisito de coincidir 4h al día todo el equipo
   - Nos gusta poder hacer pairing y trabajar en equipo a pesar de fomentar la comunicación asíncrona
 
-## 📤  ¿Cómo aplicar? -WIP-
+## 📤  ¿Cómo aplicar?
 
-👉 [Formulario para aplicar a la oferta de Backend Software Engineer](https://bit.ly/back-aplicar)
+👉 [Formulario para aplicar a la oferta de Frontend Software Engineer](https://forms.gle/9UfgD3QRNV5tDYCT7)
 
-☝️ Si por el contrario, tienes más experiencia en temas de frontend, te recomendamos que le eches un ojo a la [oferta de trabajo como Frontend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Frontend-Software-Engineer) 😊
+☝️ Si por el contrario, tienes más experiencia en temas de backend, te recomendamos que le eches un ojo a la [oferta de trabajo como Backend Software Engineer](https://github.com/CodelyTV/job-offers/wiki/Backend-Software-Engineer) 😊
 
 Lo dicho, tú no te cortes y a la mínima que sientas que este es tu sitio, dale caña 🙌💪🎩
 
